@@ -102,7 +102,6 @@
                 success: function(response) {
                     $("#errorBox").hide();
                     $("#successBox").html(response.message).show();
-                    $("#taskForm")[0].reset();
                     $("#taskRepeater").html("");
 
                     // Clear old table rows
